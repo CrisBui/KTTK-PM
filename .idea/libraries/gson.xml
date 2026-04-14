@@ -1,6 +1,7 @@
 <component name="libraryTable">
   <library name="gson">
     <CLASSES>
+      <root url="jar://$PROJECT_DIR$/frontend/lib/gson-2.10.1.jar!/" />
       <root url="jar://$PROJECT_DIR$/frontend/lib/gson.jar!/" />
     </CLASSES>
     <JAVADOC />
